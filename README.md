@@ -1,6 +1,6 @@
 # 📡 Seismic Monitor
 
-An end-to-end data pipeline that ingests real-time earthquake data from the
+An end-to-end data pipeline that ingests earthquake data from the
 USGS feed, stores it in PostgreSQL, and visualizes it through an interactive
 Streamlit dashboard.
 
